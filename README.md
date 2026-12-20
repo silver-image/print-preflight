@@ -21,6 +21,18 @@ score with the formula shown.
 Both run the same core — one set of parsers, one scoring formula, identical
 answers.
 
+## How big should a business card file be?
+
+An **85 × 55 mm** business card with 3 mm of bleed on each edge needs a
+**91 × 61 mm** artwork file. At 300 PPI, a full-bleed raster image needs at
+least **1,075 × 721 pixels**. Multiply each file dimension in millimetres
+by 300, divide by 25.4 and round up.
+
+To check the layout, open [silverimage Print Studio](https://www.silverimagelondon.com/print-studio),
+choose **Business cards** and open your PDF. Set the safe margin to **5 mm**
+to check for text near the cut. You can save a PDF proof of the selected
+page with a mockup for approval. Keep the original artwork for printing.
+
 ## Repository layout
 
 ```
